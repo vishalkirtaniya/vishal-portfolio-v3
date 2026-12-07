@@ -10,8 +10,14 @@ import Footer from "@/components/Footer";
 const timeline = [
   {
     year: "Now",
-    title: "Building a Data Science Career",
-    desc: "Applying Python, SQL and machine learning to real datasets, publishing projects as proof of work, and looking for a data scientist or analyst role where engineering rigor and analytical thinking both count.",
+    title: "Building AI Agents",
+    desc: "Building two agent-based products: an AI interviewer that runs level-based mock interviews with scoring and feedback, and a resume agent that tailors ATS-friendly resumes to job descriptions. Looking for an AI engineer role where I can build and ship LLM applications.",
+  },
+  {
+    year: "2026",
+    title: "Self-Directed AI Engineering Curriculum",
+    org: "LangChain Academy, Anthropic patterns and independent study",
+    desc: "Worked through prompt engineering, structured outputs, context engineering and embeddings; tool and function calling; agent loops, planning (ReWOO, Plan-and-Execute) and memory; stateful graph orchestration with checkpoints; supervisor and role-specialised multi-agent patterns; human-in-the-loop; agent observability; and RAG with chunking strategies and embedding model selection.",
   },
   {
     year: "June 2026",
@@ -59,39 +65,43 @@ export default function AboutPage() {
               About
             </p>
             <h1 className="font-display text-4xl md:text-6xl font-800 text-white leading-tight mb-6">
-              The analyst behind
+              The engineer behind
               <br />
-              <span className="text-gray-500">the numbers.</span>
+              <span className="text-gray-500">the agents.</span>
             </h1>
           </motion.div>
 
           {/* ── Bio + sidebar ── */}
           <div className="grid md:grid-cols-[1fr_340px] gap-16 mb-24">
             <motion.div variants={fadeUp} className="space-y-5">
-                            <p className="text-gray-300 text-lg leading-relaxed">
-                Hey — I'm <span className="text-white font-medium">Vishal</span>
-                , a data scientist and analyst who turns messy data into clear
-                decisions. I work in <span className="text-white">Python</span>{" "}
-                and <span className="text-white">SQL</span>, and I care as much
-                about the question being asked as the model answering it.
+              <p className="text-gray-300 text-lg leading-relaxed">
+                Hey, I’m <span className="text-white font-medium">Vishal</span>
+                , a software engineer moving into{" "}
+                <span className="text-white">AI engineering</span>. I build
+                LLM applications where the model is one part of a system that
+                also has tools, memory, state and checks.
               </p>
               <p className="text-gray-400 leading-relaxed">
-                My recent work includes analysing 120K+ e-commerce transactions
-                to find a retention gap hiding in the revenue numbers, building
-                a Streamlit dashboard for stakeholders, and backtesting
-                trading strategies with parallelised parameter search ranked by
-                Sharpe ratio and drawdown.
+                I’m currently building two agent products. The first is an AI
+                interviewer that runs level-based mock interviews for junior,
+                mid and senior candidates, scores them against a rubric, and
+                gives feedback on what to improve. The second is a resume agent
+                that tailors an ATS-friendly resume to each job description.
               </p>
               <p className="text-gray-400 leading-relaxed">
-                Before pivoting to data, I spent about two years as a full-stack
-                developer shipping production software. That means I write
-                maintainable code, design sensible schemas, and can take an
-                analysis from a notebook to something deployed and usable.
+                I’ve studied the parts that make agents work in practice: tool
+                schema design, planning and memory, stateful graphs with
+                checkpoints, supervisor and critic/verifier patterns,
+                human-in-the-loop approval, observability, and RAG with sensible
+                chunking and embedding choices. I also know why agents break,
+                and I design around it.
               </p>
               <p className="text-gray-400 leading-relaxed">
-                I'm now going deeper into machine learning — scikit-learn,
-                PyTorch and model evaluation. Outside work I lift, run, and
-                tinker with my Fedora Linux setup.
+                Before this I spent about two years as a full-stack developer
+                shipping production software, and I’ve done data work in Python
+                and SQL. That means I write maintainable code and can take an
+                AI prototype to something deployed. Outside work I lift, run,
+                and tinker with my Fedora Linux setup.
               </p>
 
               <div className="pt-4 flex flex-wrap gap-3">
@@ -119,7 +129,7 @@ export default function AboutPage() {
                 {[
                   { label: "Based in", value: "India 🇮🇳" },
                   { label: "Experience", value: "~2 years engineering" },
-                  { label: "Focus", value: "Data Science + ML" },
+                  { label: "Focus", value: "LLM apps & agents" },
                   { label: "OS", value: "Linux" },
                   { label: "Status", value: "Open to work ✓" },
                 ].map(({ label, value }) => (
@@ -141,10 +151,10 @@ export default function AboutPage() {
                 </h3>
                 <ul className="space-y-2.5">
                   {[
-                    "Deepening ML: scikit-learn & PyTorch",
-                    "Adding new data projects to this site",
-                    "Refining quantitative backtesting system",
-                    "Looking for data scientist / analyst roles",
+                    "Building AI Interviewer (phase 1)",
+                    "Building Resume Agent (ATS-friendly)",
+                    "Going deeper on LangGraph orchestration and RAG",
+                    "Looking for AI engineer roles",
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-2">
                       <span className="w-1 h-1 rounded-full bg-cyan-400 mt-2 flex-shrink-0" />

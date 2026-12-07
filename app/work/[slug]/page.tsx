@@ -74,7 +74,11 @@ export default function WorkDetailPage({ params }: Props) {
                 <p className="text-[10px] text-gray-600 uppercase tracking-widest mb-1">Role</p>
                 <p className="text-sm text-gray-200 font-medium">{project.role}</p>
               </div>
-              <div className="flex items-end gap-1 col-span-2 sm:col-span-1 w-[300px]">
+              <div>
+                <p className="text-[10px] text-gray-600 uppercase tracking-widest mb-1">Status</p>
+                <p className="text-sm text-gray-200 font-medium">{project.status}</p>
+              </div>
+              <div className="flex items-end gap-1 col-span-2 sm:col-span-3">
                 {project.githubFrontend && (
                   <a
                     href={project.githubFrontend}
@@ -157,7 +161,7 @@ export default function WorkDetailPage({ params }: Props) {
                   className="w-6 h-px"
                   style={{ background: project.color }}
                 />
-                Key Outcomes
+                {project.status === "In progress" ? "Scope & Progress" : "Key Outcomes"}
               </h2>
               <ul className="grid sm:grid-cols-2 gap-3">
                 {project.details.outcomes.map((outcome) => (

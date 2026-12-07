@@ -58,9 +58,17 @@ export default function FeaturedWork() {
               />
 
               <div className="relative p-7 md:p-8">
+                {/* Status */}
+                {project.status === "In progress" && (
+                  <p className="inline-flex items-center gap-2 text-[10px] font-medium text-cyan-400 mb-4">
+                    <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse" />
+                    In progress
+                  </p>
+                )}
+
                 {/* Tags */}
                 <div className="flex flex-wrap gap-2 mb-5">
-                  {project.tags.slice(0, 3).map((tag) => (
+                  {project.tags.slice(0, 4).map((tag) => (
                     <span
                       key={tag}
                       className="text-[10px] font-medium text-gray-500 bg-white/4 border border-white/6 px-2.5 py-1 rounded-full"
@@ -116,7 +124,7 @@ export default function FeaturedWork() {
               </div>
             </motion.div>
           ))}
-          {/* Placeholder for upcoming projects — delete once you have a 4th featured project */}
+          {/* Placeholder shown only when the number of featured projects is odd */}
           {featured.length % 2 === 1 && (
             <motion.div
               variants={scaleIn}
@@ -127,11 +135,11 @@ export default function FeaturedWork() {
                 In progress
               </p>
               <h3 className="font-display text-xl md:text-2xl font-700 text-gray-300 mb-2">
-                More data projects coming
+                More AI projects coming
               </h3>
               <p className="text-sm text-gray-500 leading-relaxed">
-                Machine learning, forecasting and end-to-end analytics projects
-                are being added here — follow along on GitHub.
+                RAG, evaluation and agent-observability projects are being
+                added here. Follow along on GitHub.
               </p>
             </motion.div>
           )}

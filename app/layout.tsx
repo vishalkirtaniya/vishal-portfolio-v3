@@ -17,12 +17,12 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Vishal · Data Scientist & Analyst",
-  description: "Data scientist and analyst turning messy data into decisions with Python, SQL, machine learning and dashboards.",
-  keywords: ["Data Scientist", "Data Analyst", "Python", "SQL", "Pandas", "Machine Learning", "Streamlit", "Portfolio"],
+  title: "Vishal · AI Engineer",
+  description: "AI engineer building LLM applications and multi-agent systems: tool use, RAG, structured outputs and stateful orchestration.",
+  keywords: ["AI Engineer", "LLM", "AI Agents", "Multi-Agent Systems", "RAG", "LangGraph", "Prompt Engineering", "Python", "Portfolio"],
   openGraph: {
-    title: "Vishal · Data Scientist & Analyst",
-    description: "Data scientist and analyst turning messy data into decisions with Python, SQL, machine learning and dashboards.",
+    title: "Vishal · AI Engineer",
+    description: "AI engineer building LLM applications and multi-agent systems: tool use, RAG, structured outputs and stateful orchestration.",
     type: "website",
   },
 };

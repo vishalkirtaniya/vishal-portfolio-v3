@@ -7,7 +7,7 @@ import { fadeUp, stagger } from "@/lib/motion";
 import { stats } from "@/lib/data";
 import { useEffect, useState } from "react";
 
-const TITLES = ["Data Scientist", "Data Analyst", "ML Practitioner"];
+const TITLES = ["AI Engineer", "Agent Builder", "LLM App Developer"];
 
 function useTypewriter(
   words: string[],
@@ -78,7 +78,7 @@ export default function HeroSection() {
           <motion.div variants={fadeUp} className="mb-8">
             <span className="inline-flex items-center gap-2 text-xs font-medium text-cyan-400 border border-cyan-400/20 bg-cyan-400/5 px-3 py-1.5 rounded-full">
               <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse" />
-              Open to Data Science roles
+              Open to AI Engineer roles
             </span>
           </motion.div>
 
@@ -101,11 +101,11 @@ export default function HeroSection() {
             variants={fadeUp}
             className="text-gray-400 text-lg sm:text-xl max-w-2xl leading-relaxed mb-10"
           >
-            I craft clean, performant web applications — from elegant React
-            interfaces to battle-tested backend systems. Currently exploring the
-            intersection of{" "}
-            <span className="text-gray-200">full-stack development</span> and{" "}
-            <span className="text-gray-200">algorithmic trading</span>.
+            I build LLM-powered applications: multi-agent workflows, tool use,
+            RAG and structured outputs, on top of two years of production
+            software engineering. Right now I’m building an{" "}
+            <span className="text-gray-200">AI mock interviewer</span> and a{" "}
+            <span className="text-gray-200">job-aware resume agent</span>.
           </motion.p>
 
           {/* CTAs */}
@@ -117,7 +117,7 @@ export default function HeroSection() {
               href="/work"
               className="group inline-flex items-center gap-2 bg-cyan-400 text-black text-sm font-semibold px-6 py-3 rounded-full hover:bg-cyan-300 transition-colors duration-200"
             >
-              View data projects
+              View AI projects
               <ArrowRight
                 size={16}
                 className="group-hover:translate-x-1 transition-transform duration-200"

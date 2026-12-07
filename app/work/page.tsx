@@ -8,7 +8,7 @@ import { fadeUp, stagger, scaleIn } from "@/lib/motion";
 import Footer from "@/components/Footer";
 import { useState } from "react";
 
-const FILTERS = ["All", "Data Science", "Engineering"] as const;
+const FILTERS = ["All", "AI Engineering", "Data Science", "Engineering"] as const;
 
 export default function WorkPage() {
   const [filter, setFilter] = useState<(typeof FILTERS)[number]>("All");
@@ -30,7 +30,7 @@ export default function WorkPage() {
               All Projects
             </h1>
             <p className="text-gray-400 text-lg leading-relaxed">
-              Data analysis, ML and quantitative projects — plus the software engineering work that lets me ship them.
+              Agent and LLM projects first, then the data and software engineering work that lets me ship them.
             </p>
           </motion.div>
 
@@ -81,6 +81,11 @@ export default function WorkPage() {
                   <div className="flex items-center justify-between mb-5">
                     <span className="text-[10px] font-medium text-gray-600 tracking-widest uppercase">
                       {project.year}
+                      {project.status === "In progress" && (
+                        <span className="ml-2 text-cyan-400 normal-case tracking-normal">
+                          In progress
+                        </span>
+                      )}
                     </span>
                     <span className="text-[10px] font-medium text-gray-600">
                       {project.role}
